@@ -1,0 +1,5 @@
+[functions.generate-pack-copy]
+verify_jwt = true
+
+[functions.extract-spec-data]
+verify_jwt = true

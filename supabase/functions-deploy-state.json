@@ -1,0 +1,13 @@
+{
+  "projectId": "68433225",
+  "functions": {
+    "extract-spec-data": {
+      "hasChanged": false,
+      "hash": "5ca078abefa997255ac0314ed42ab5bbb1315140d37332b6edc9e4f337ca3481460125cfdb3999f2fda1e9c31e2b4ea25f60ed36ad474ccad4ebebbcd6691237"
+    },
+    "generate-pack-copy": {
+      "hasChanged": false,
+      "hash": "51ccb8471cf4c00e1c264d4cfad3a687dfa5a7b475e61372ceecc87cd823c65b460125cfdb3999f2fda1e9c31e2b4ea25f60ed36ad474ccad4ebebbcd6691237"
+    }
+  }
+}
